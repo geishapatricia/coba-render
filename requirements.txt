@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlmodel
+python-dotenv
+psycopg2-binary
+streamlit
+pandas
+plotly
+sqlalchemy
+requests
